@@ -1,12 +1,4 @@
 {
   "version": 1,
-  "mails": [
-    {
-      "id": 1,
-      "from": "N0tch",
-      "rank": "admin",
-      "text": "Hallo",
-      "time": "2026-11-28T12:15:29+00:00"
-    }
-  ]
+  "mails": []
 }

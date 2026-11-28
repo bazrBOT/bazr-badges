@@ -9,6 +9,22 @@
         "admin"
       ],
       "clan": true
+    },
+    {
+      "uuid": "df5bc4c8-a025-4e0d-ab5b-d5722217a5dc",
+      "name": "X_Forx",
+      "roles": [
+        "srmod"
+      ],
+      "clan": false
+    },
+    {
+      "uuid": "bec92d47-2b7c-4758-8041-af7e52854f1d",
+      "name": "MangoYoghurt",
+      "roles": [
+        "mod"
+      ],
+      "clan": false
     }
   ]
 }

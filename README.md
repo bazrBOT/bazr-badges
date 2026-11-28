@@ -2,7 +2,7 @@
 
 <h1 align="center">BAZR Badges</h1>
 
-<p align="center"><a href="download/bazr-badges-1.2.0.jar"><b>⬇ bazr-badges-1.2.0.jar herunterladen</b></a> · Fabric 1.21.11</p>
+<p align="center"><a href="https://github.com/bazrBOT/bazr-badges/raw/main/download/bazr-badges-1.2.0.jar"><b>⬇ bazr-badges-1.2.0.jar herunterladen</b></a> · Fabric 1.21.11</p>
 
 Fabric-Mod für **Minecraft 1.21.11** von **BAZR Market**.
 
@@ -36,7 +36,7 @@ Die Mod beweist dabei über Mojang, dass dir der Account gehört (wie beim Einlo
 ## Installieren
 
 1. [Fabric Loader](https://fabricmc.net/use/) für 1.21.11 und die [Fabric API](https://modrinth.com/mod/fabric-api) installieren.
-2. [`bazr-badges-1.2.0.jar`](download/bazr-badges-1.2.0.jar) herunterladen und in den `mods`-Ordner legen.
+2. [`bazr-badges-1.2.0.jar`](https://github.com/bazrBOT/bazr-badges/raw/main/download/bazr-badges-1.2.0.jar) herunterladen und in den `mods`-Ordner legen.
 3. Minecraft starten. `/bazr` zeigt den Status, `/bazr reload` lädt die Liste neu.
 
 Discord: https://discord.gg/EC52kVssrp

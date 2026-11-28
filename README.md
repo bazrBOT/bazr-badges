@@ -1,6 +1,10 @@
 # BAZR Badges
 
-Fabric-Mod für **Minecraft 1.21.11**. Sie zeigt mit BAZR-Logo in einer eigenen Zeile über dem Namen und in der Tab-Liste an, wer wirklich zu **BAZR Market** gehört:
+Fabric-Mod für **Minecraft 1.21.11** von **BAZR Market**.
+
+## Abzeichen über dem Namen
+
+Über dem Kopf (eigene Zeile mit BAZR-Logo) und in der Tab-Liste siehst du, wer wirklich dazugehört:
 
 | Abzeichen | Bedeutung |
 |---|---|
@@ -8,14 +12,29 @@ Fabric-Mod für **Minecraft 1.21.11**. Sie zeigt mit BAZR-Logo in einer eigenen 
 | **[Admin ✔]** / **[SrMod ✔]** / **[Mod ✔]** / **[Helper ✔]** | Echtes Team-Mitglied von BAZR Market |
 | **[Trusted ✔]** | Vertrauenswürdiger Trader |
 
-Die Liste kommt direkt aus dem BAZR-Market-Discord und ist an die **Minecraft-UUID** gebunden. Wer nur einen ähnlichen Namen hat oder sich „[BAZR]“ als Präfix gibt, bekommt **kein** ✔.
+Die Liste kommt direkt aus dem BAZR-Market-Discord und ist an die **Minecraft-UUID** gebunden. Ein ähnlicher Name oder ein gekauftes „[BAZR]“-Präfix bringt **kein** ✔.
+
+## Mail-Menü (Taste B)
+
+- Alle Flüsternachrichten (`/msg`) werden als Unterhaltungen gespeichert – auch die, die reinkommen, während das Menü zu ist.
+- Einfach eine Unterhaltung anklicken, unten schreiben, **Enter** – die Mod schickt automatisch `/msg Name Text`.
+- **★ Clan-Post:** Rundmails vom BAZR-Team an alle Clan-Mitglieder. Neue Clan-Mails werden beim Spielen angezeigt.
+- Die Taste lässt sich unter *Optionen → Steuerung → BAZR Badges* ändern.
+
+## Discord verknüpfen
+
+1. Im BAZR-Discord `/verifizieren <Minecraft-Name>` eingeben – du bekommst einen Code.
+2. In Minecraft `/bazr verify <Code>` eingeben.
+3. Fertig: Deine Discord-Rollen (Clan, Trusted, Team) erscheinen ab jetzt automatisch als Abzeichen.
+
+Die Mod beweist dabei über Mojang, dass dir der Account gehört (wie beim Einloggen auf einen Server). Dein Passwort oder Token verlässt dein Spiel nicht.
 
 ## Installieren
 
 1. [Fabric Loader](https://fabricmc.net/use/) für 1.21.11 und die [Fabric API](https://modrinth.com/mod/fabric-api) installieren.
-2. [`bazr-badges-1.1.0.jar`](download/bazr-badges-1.1.0.jar) herunterladen und in den `mods`-Ordner legen.
-3. Minecraft starten. Mit `/bazr` siehst du, wie viele verifizierte Spieler geladen sind, `/bazr reload` lädt die Liste neu.
+2. [`bazr-badges-1.2.0.jar`](download/bazr-badges-1.2.0.jar) herunterladen und in den `mods`-Ordner legen.
+3. Minecraft starten. `/bazr` zeigt den Status, `/bazr reload` lädt die Liste neu.
 
 Discord: https://discord.gg/EC52kVssrp
 
-> `badges.json` wird automatisch vom BAZR-Discord-Bot aktualisiert. Bitte nicht von Hand ändern.
+> `badges.json` und `mails.json` werden automatisch vom BAZR-Discord-Bot aktualisiert. Clan-Mails sind öffentlich lesbar – bitte nichts Geheimes reinschreiben.

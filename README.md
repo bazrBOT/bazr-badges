@@ -1,4 +1,8 @@
-# BAZR Badges
+<p align="center"><img src="logo.png" width="160" alt="BAZR Market Logo"></p>
+
+<h1 align="center">BAZR Badges</h1>
+
+<p align="center"><a href="download/bazr-badges-1.2.0.jar"><b>⬇ bazr-badges-1.2.0.jar herunterladen</b></a> · Fabric 1.21.11</p>
 
 Fabric-Mod für **Minecraft 1.21.11** von **BAZR Market**.
 

@@ -25,6 +25,14 @@
         "mod"
       ],
       "clan": false
+    },
+    {
+      "uuid": "7665bb27-9861-44a1-afe9-067b1165070f",
+      "name": "Prism_Market",
+      "roles": [
+        "admin"
+      ],
+      "clan": true
     }
   ]
 }

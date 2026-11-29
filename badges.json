@@ -3,6 +3,14 @@
   "server": "BAZR Market",
   "players": [
     {
+      "uuid": "bec92d47-2b7c-4758-8041-af7e52854f1d",
+      "name": "MangoYoghurt",
+      "roles": [
+        "srmod"
+      ],
+      "clan": false
+    },
+    {
       "uuid": "87d9bda9-e2fc-41bb-b74b-e27e1d2ba146",
       "name": "N0tch_19",
       "roles": [
@@ -15,14 +23,6 @@
       "name": "X_Forx",
       "roles": [
         "srmod"
-      ],
-      "clan": false
-    },
-    {
-      "uuid": "bec92d47-2b7c-4758-8041-af7e52854f1d",
-      "name": "MangoYoghurt",
-      "roles": [
-        "mod"
       ],
       "clan": false
     },

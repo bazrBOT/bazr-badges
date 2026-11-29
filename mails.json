@@ -1,4 +1,12 @@
 {
   "version": 1,
-  "mails": []
+  "mails": [
+    {
+      "id": 1,
+      "from": "PrismVB",
+      "rank": "srmod",
+      "text": "Yasar hat nen PC",
+      "time": "2026-11-29T10:55:23+00:00"
+    }
+  ]
 }

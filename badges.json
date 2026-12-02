@@ -5,9 +5,7 @@
     {
       "uuid": "bec92d47-2b7c-4758-8041-af7e52854f1d",
       "name": "MangoYoghurt",
-      "roles": [
-        "admin"
-      ],
+      "roles": [],
       "clan": true
     },
     {
